@@ -1,5 +1,5 @@
 Welcome to the Hunchback wiki!
-<img src='https://g.gravizo.com/svg?
+![](https://g.gravizo.com/svg?
 @startuml;
 
 actor User;
@@ -26,5 +26,5 @@ A --> User: Done;
 deactivate A;
 
 @enduml
-'>
+')
         
